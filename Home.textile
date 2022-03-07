@@ -1,0 +1,17 @@
+bq. Welcome to FreeWiki
+
+***
+
+* Command for @iloveradiobot:
+_!help - Show A Commands_
+* For Commands:
+_!play <songname> - Play a song for repository_
+_!skip - Skip the song_
+_!search <name> - Search a song_
+
+* How to Setup:
+Use _!setup_ repository you
+DONE
+
+* MD Commands:
+_!setupMD_
