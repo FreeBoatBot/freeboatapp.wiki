@@ -1,0 +1,12 @@
+<pre><code>!setupMD
+Successfully added request.md</code></pre>
+How to setup and use request?
+
+* Setup:
+Use _!setupMD_ or @iloveradiobot, setup a request song
+
+* Songs Base By YouTube
+👍 
+* Use:
+Open request.md
+Type song you want
